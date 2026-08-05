@@ -13,3 +13,16 @@ int main()
 }
 
 --- over and out
+
+
+
+Code of Hello.exe:
+#include <stdio.h>
+int main() {
+    FILE *open;
+    open = fopen("hello2.txt", "w");
+    fprintf(open, "Hello, World!\n");
+    fclose(open);
+    printf("File written successfully.\n");
+    return 0;
+}
